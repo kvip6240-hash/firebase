@@ -3,8 +3,9 @@ import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
+import 'botn.dart';
 import 'botnov.dart';
-import 'home.dart';
+//import 'home.dart';
 
 class Signuppgae extends StatefulWidget {
   const Signuppgae({super.key});
@@ -33,7 +34,7 @@ class _SignuppgaeState extends State<Signuppgae> {
     await FirebaseAuth.instance.createUserWithEmailAndPassword(
         email: email.text,
         password: password.text);
-    Navigator.push(context, MaterialPageRoute(builder: (context)=>Home()));
+    Navigator.push(context, MaterialPageRoute(builder: (context)=>Qwerty()));
   }
 
 

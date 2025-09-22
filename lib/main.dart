@@ -1,10 +1,14 @@
 
 
 import 'package:dragon1/profile.dart';
+import 'package:dragon1/shardp.dart';
+import 'package:dragon1/splach2%20home.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'botn.dart';
+import 'example.dart';
 import 'firebase_options.dart';
 import 'login.dart';
 
@@ -34,7 +38,7 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: themePro.darkmode ? ThemeData.dark() : ThemeData.light(),
 
-        home: Asd()
+        home: arms()
     );
   }
 }

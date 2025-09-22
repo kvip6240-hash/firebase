@@ -7,8 +7,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
+import 'botn.dart';
 import 'botnov.dart';
-import 'home.dart';
+//import 'home.dart';
 
 
 
@@ -39,7 +40,7 @@ class _AsdState extends State<Asd> {
     await FirebaseAuth.instance.signInWithEmailAndPassword(
         email: email.text,
         password: password.text);
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>arms()));
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Qwerty()));
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text("login successfully")));
   }
 
@@ -80,7 +81,6 @@ class _AsdState extends State<Asd> {
       print(e);
     }
   }
-
 
   @override
   Widget build(BuildContext context) {

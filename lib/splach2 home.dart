@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 
 import 'botn.dart';
 import 'botnov.dart';
-import 'home.dart';
+//import 'home.dart';
 import 'image pic 1.dart';
 import 'list one.dart';
 import 'login.dart';
@@ -20,13 +20,14 @@ class arms extends StatefulWidget {
 }
 
 class _armsState extends State<arms> {
+
   @override
   void initState() {
     super.initState();
     Timer(Duration(seconds: 3), () {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => bot()),
+        MaterialPageRoute(builder: (context) => Asd()),
       );
     });
   }

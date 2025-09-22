@@ -1,4 +1,6 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class them extends StatefulWidget {
 
@@ -9,6 +11,12 @@ class them extends StatefulWidget {
 }
 
 class _themState extends State<them> {
+
+  Future<void> saveLoginState() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool('isLoggedIn', true);
+  }
+
 
   bool dark = false;
 

@@ -2,8 +2,10 @@
 
 import 'dart:async';
 
-import 'package:dragon1/home.dart';
+//import 'package:dragon1/home.dart';
 import 'package:flutter/material.dart';
+
+import 'botn.dart';
 
 
 class SplashScreen extends StatefulWidget {
@@ -18,7 +20,7 @@ class _SplashScreenState extends State<SplashScreen> {
     Timer(Duration(seconds: 3), () {
 
       Navigator.of(context).pushReplacement(
-        MaterialPageRoute(builder: (context) =>Home()),
+        MaterialPageRoute(builder: (context) =>Qwerty()),
       );
     });
   }

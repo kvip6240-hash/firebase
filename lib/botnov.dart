@@ -1,4 +1,5 @@
 import 'package:dragon1/profile.dart';
+import 'package:dragon1/splach2%20home.dart';
 import 'package:dragon1/theme.dart';
 import 'package:flutter/material.dart';
 

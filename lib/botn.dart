@@ -1,9 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
 import 'login.dart';
-
 
 class Qwerty extends StatefulWidget {
   const Qwerty({super.key});
@@ -86,23 +84,8 @@ class _QwertyState extends State<Qwerty> {
               ),
             ),
           ),
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: TextFormField(
-              controller: password,
-              decoration: InputDecoration(
-                prefixIcon: Icon(Icons.password),
-                filled: true,
-                fillColor: Colors.white,
-                hintText: "Enter your Password",
-                border: OutlineInputBorder(),
-              ),
-            ),
-          ),
           SizedBox(height: 40,),
           ElevatedButton(onPressed: add, child: Text("Click")),
-
-
           Expanded(
             child: ListView.builder(
                 itemCount: a.length,
@@ -133,10 +116,6 @@ class _QwertyState extends State<Qwerty> {
       ),
     );
   }
-
-
-
-
 }
 
 

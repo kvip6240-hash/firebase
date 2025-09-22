@@ -2,6 +2,8 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'login.dart';
+
 
 class Qwerty extends StatefulWidget {
   const Qwerty({super.key});
@@ -34,8 +36,8 @@ class _QwertyState extends State<Qwerty> {
 
   route(String data)
   {
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>qwe(data: data))).
-    then((editValue){
+    Navigator.push(context, MaterialPageRoute(builder: (context)=>qwe(data: data))).
+   then((editValue){
       setState(() {
         a[a.indexWhere((element)=>element==data)]=editValue;
       });
@@ -131,6 +133,10 @@ class _QwertyState extends State<Qwerty> {
       ),
     );
   }
+
+
+
+
 }
 
 
